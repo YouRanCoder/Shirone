@@ -32,6 +32,7 @@
 		"content:sync": "node scripts/content/sync.mjs",
 		"content:clean": "node scripts/content/clean.mjs",
 		"content:watch": "node scripts/content/sync.mjs --watch",
+		"dev:watch": "node scripts/dev-watch.mjs",
 		"content:validate": "node scripts/content/sync.mjs --dry-run",
 		"content:eject": "node scripts/content/eject.mjs",
 		"content:export": "node scripts/content/export.mjs",
